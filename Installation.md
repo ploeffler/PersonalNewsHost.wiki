@@ -72,4 +72,4 @@ Die Telegram-Nachrichten werden durch einen separaten Workflow **frühestens nac
 - **Fork-Sicherheit:** Forks erhalten weder die Secrets des Originals noch Zugriff darauf. Öffentliche Konfigurationsdateien werden hingegen mitkopiert.
 - **Geheimnisse niemals committen:** Auch nach einem Löschen können sie in der Git-Historie verbleiben.
 
-Weiterführende Dokumentation: [Konfiguration](Konfiguration.md) · [Betrieb und Sicherheit](Betrieb-und-Sicherheit.md) · [Technik](Technik.md).
+Weiterführende Dokumentation: [Konfiguration](Konfiguration) · [Betrieb und Sicherheit](Betrieb-und-Sicherheit) · [Technik](Technik).
